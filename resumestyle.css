@@ -1,0 +1,58 @@
+body{
+    color:white;
+    background-image:url("final\ wave.jpg");
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    text-align:center;
+    
+}
+#main {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #071d41;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #b2c3db;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.header {
+    text-align: center;
+    border-bottom: 2px solid #b2c3db;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+
+}
+
+.section {
+    margin-bottom: 30px;
+    background-color:#09224a;
+    border-radius:50px;
+    opacity:0.7;
+    padding:20px;
+    border:1px solid white;
+
+}
+.section:hover{
+    opacity:1;
+    border:1px solid white;
+}
+       
+.section h3 {
+    color: #fbfbfb;
+    font-family: 'Playfair Display', serif;
+    padding-left: 15px;
+    margin-bottom: 15px;
+        
+}
+        
+.item {
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+p
+{
+    margin-left:20px;
+    color:rgb(135, 156, 201);
+}

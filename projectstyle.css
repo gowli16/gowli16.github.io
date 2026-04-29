@@ -1,0 +1,108 @@
+body{
+  background-image:url("final\ wave.jpg");
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-position:right;
+  opacity:0.9;
+}
+#myprojects{
+    color:white;
+    font-family: 'Playfair Display', serif;
+    text-align:center;
+    margin-top:20px;
+}
+
+#main{
+    display:flex;
+    flex-wrap: nowrap;
+    gap:20px;
+    justify-content:flex-start;
+    margin-top:20px;
+    transition: transform 0.5s ease;
+    padding:50px;
+}
+
+.project{
+  background:rgb(8, 5, 61);
+  height:500px;
+  width:400px;
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  color:white;
+  flex: 0 0 auto;
+}
+
+.project:hover{
+  border:0.5px solid white;
+}
+
+.description{
+    padding:20px;
+    font-size:18px;
+    font-family: 'Playfair Display', serif;
+    text-align:justify;
+    margin-top:-10px;
+}
+
+#slide{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+#arrow, #arrow2{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background-color:white;
+    border-radius:50%;
+    height:3rem;
+    width:3rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0.7;
+    cursor:pointer;
+    z-index: 1000;
+}
+
+#arrow{
+    right:20px;
+}
+
+#arrow2{
+    left:20px;
+}
+
+#arrow:hover, #arrow2:hover{
+    opacity:1;
+    transform:translateY(-50%) scale(1.5);
+}
+
+img{
+    margin-top:-100px;
+}
+
+.click{
+    background-color:rgb(4, 11, 37);
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    margin-top:-20px;
+    opacity:0.8;
+}
+
+.click:hover{
+    opacity:1;
+    transform:scale(1.1);
+}
+
+a{
+    text-decoration:none;
+    color:white;
+}
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="stylesheet" href="projectstyle.css">
+</head>
+<body>
+<h1 style="text-align:center;color:white;margin-top:20px">My Projects</h1>
+<div id="slide">
+    <div id="arrow"><p style="font-size:20px;text-align:center;margin-top:12px"><b>→</b></p></div>
+    <div id="arrow2"><p style="font-size:20px;text-align:center;margin-top:12px"><b>←</b></p></div>
+
+    <div id="main">
+        <div class="project">
+            <img src="medico.webp" height="350px" width="400px">
+            <h2>MediCo</h2>
+            <p class="description">Medico is an AI-powered healthcare application designed to provide personalized medical advice and improve patient outcomes.</p>
+            <div class="click"><a href="https://github.com/epochon/porstein.git" target="_blank">view on github</a></div>
+        </div>
+        <div class="project">
+            <img src="krishi mitra.webp" height="350px" width="400px">
+            <h2>Krishi Mitra</h2>
+            <p class="description">Krishi Mitra is a farming assistance application that provides real-time support to farmers with crop management and market insights.</p>
+            <div class="click"><a href="https://github.com/gowli16/make-a-ton.git" target="_blank">view on github</a></div>
+        </div>
+        <div class="project">
+            <img src="quantum key.jpg" height="350px" width="400px">
+            <h2>Quantum Key Distributor</h2>
+            <p class="description">Quantum Key Distributor is a secure key distribution system leveraging quantum cryptography for enhanced security.</p>
+            <div class="click"><a href="https://github.com/gowli16/cryptics.git" target="_blank">view on github</a></div>
+        </div>
+        <div class="project">
+            <img src="quantum key.jpg" height="350px" width="400px">
+            <h2>Quantum Key Distributor</h2>
+            <p class="description">Quantum Key Distributor is a secure key distribution system leveraging quantum cryptography for enhanced security.</p>
+            <div class="click"><a href="https://github.com/gowli16/cryptics.git" target="_blank">view on github</a></div>
+        </div>
+    </div>
+</div>
+<script>
+let position = 0;
+const cardWidth = 420;
+const container = document.getElementById("main");
+const maxScroll = -(container.scrollWidth - document.getElementById("slide").offsetWidth);
+
+document.getElementById("arrow").onclick = function() 
+{
+    if (position > maxScroll) {
+        position -= cardWidth;
+        if (position < maxScroll) position = maxScroll;
+        container.style.transform = "translateX(" + position + "px)";
+    }
+};
+
+document.getElementById("arrow2").onclick = function() 
+{
+    if (position < 0)
+    {
+        position += cardWidth;
+        if (position > 0) position = 0;
+        container.style.transform = "translateX(" + position + "px)";
+    }
+};
+</script>
+</body>
+</html>
